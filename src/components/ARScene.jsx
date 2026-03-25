@@ -11,10 +11,16 @@ export default function ARScene() {
 
   onMount(async () => {
     // 1. Inisialisasi MindAR
+    // mindarThree = new MindARThree({
+    //   container: containerRef,
+    //   imageTargetSrc:
+    //     "https://cdn.jsdelivr.net/gh/hiukim/mind-ar-js@1.2.5/examples/image-tracking/assets/card-example/card.mind",
+    //   uiScanning: "no",
+    //   uiLoading: "no",
+    // });
     mindarThree = new MindARThree({
       container: containerRef,
-      imageTargetSrc:
-        "https://cdn.jsdelivr.net/gh/hiukim/mind-ar-js@1.2.5/examples/image-tracking/assets/card-example/card.mind",
+      imageTargetSrc: "/bydm6.mind",
       uiScanning: "no",
       uiLoading: "no",
     });
